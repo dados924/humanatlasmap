@@ -2072,5 +2072,6 @@ function gsearch(v){v=v.toLowerCase().trim();const r=$('gres');if(!v){r.innerHTM
  const t=today();$('tdy').innerHTML=`Today: <a href="index.html#" onclick="go('pro','${t.slug}');return false">${esc(t.name)}</a>`;
  const m=location.hash.match(/^#mesh=(.+)$/);if(m){const l=m[1].split(',').filter(s=>PROFILES.some(p=>p.slug===s));if(l.length){mesh=l;go('mesh')}}})();
 </script>
+<footer style="text-align:center;padding:18px 12px;font:12px/1.4 system-ui,sans-serif;opacity:.7">Licensed under Apache 2.0</footer>
 </body></html>
 <script async src=".netlify/scripts/hud%3Fvariant=public" data-nf-variant="public" data-netlify-site-id="c6227e1e-0576-4d36-8ed7-5c94b342aed2" data-app-host="app.netlify.com" data-account-tier="free"></script>
